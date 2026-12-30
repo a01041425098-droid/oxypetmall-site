@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="옥시펫몰">
+  <rect width="64" height="64" rx="16" fill="#26493c"/>
+  <path d="M20 44c0-8 5-13 12-13s12 5 12 13" fill="none" stroke="#f2e6cf" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="23" cy="25" r="4.2" fill="#f2e6cf"/>
+  <circle cx="32" cy="20.5" r="4.2" fill="#f2e6cf"/>
+  <circle cx="41" cy="25" r="4.2" fill="#f2e6cf"/>
+  <path d="M32 50v6" stroke="#f2e6cf" stroke-width="3.4" stroke-linecap="round"/>
+</svg>
