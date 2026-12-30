@@ -162,6 +162,8 @@ table{border-collapse:collapse}
 
 /* ---------- 카테고리 그리드 ---------- */
 .cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+/* 고르기 전에 함께 확인하는 것(01~04) — 태블릿 이상 4열, 모바일 2×2 */
+.cat-grid.check-grid{grid-template-columns:repeat(4,1fr);gap:16px}
 .cat-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:border-color .15s,transform .15s}
 .cat-card:hover{border-color:#c9bfa9;transform:translateY(-2px)}
 .cat-art{aspect-ratio:4/3;background:#fbf9f4;border-bottom:1px solid var(--line);overflow:hidden}
@@ -295,6 +297,7 @@ table{border-collapse:collapse}
 /* ---------- 반응형 ---------- */
 @media (max-width:1080px){
   .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .cat-grid.check-grid{grid-template-columns:repeat(4,1fr)}
   .promise{grid-template-columns:repeat(2,1fr)}
   .hero .wrap{grid-template-columns:1fr;gap:32px;padding-top:46px;padding-bottom:46px}
   .hero-art{max-width:600px}
@@ -332,6 +335,11 @@ table{border-collapse:collapse}
   .hero-actions .btn{flex:1 1 100%}
   .promise{grid-template-columns:1fr}
   .cat-grid{grid-template-columns:1fr}
+  .cat-grid.check-grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .check-grid .promise-item{padding:16px 14px 16px}
+  .check-grid .promise-item .num{width:28px;height:28px;font-size:13px;margin-bottom:8px}
+  .check-grid .promise-item h3{font-size:16.5px}
+  .check-grid .promise-item p{font-size:14px;line-height:1.68}
   .pgrid{grid-template-columns:1fr}
   .mbar{display:grid}
   .cta-box{padding:28px 22px}
