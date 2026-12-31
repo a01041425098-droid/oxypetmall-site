@@ -1,7 +1,7 @@
 # 옥시펫몰 (OXYPET MALL) — 비공개 미리보기
 
 반려견 보조케어·노령견·수술 후 케어 전문 몰의 정적 사이트입니다.
-예정 도메인 `oxypetmall.com` (아직 **연결하지 않음**). 지금은 GitHub Pages 미리보기로만 열립니다.
+도메인 `oxypetmall.com` — 2026-12-31 후이즈 DNS(A 4개 + `www` CNAME) → GitHub Pages 연결, HTTPS(Let's Encrypt) 적용. 비공개 미리보기(noindex, nofollow)는 그대로입니다.
 
 - 운영: 주식회사 세보에너지 · 대전광역시 대덕구 벚꽃길 116-1 · 1522-1506 · a01041425098@gmail.com
 - 공개 상태: **비공개 미리보기** — 전 페이지 `noindex, nofollow`, `robots.txt` `Disallow: /`, 주문·결제 없음
