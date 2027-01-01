@@ -1,9 +1,9 @@
 # 옥시펫몰 (OXYPET MALL) — 비공개 미리보기 · noindex, nofollow
 
-반려견 보조케어 · 노령견 · 수술 후 케어. 반려견 보조케어·노령견·수술 후 케어 보조·케어 용품 8개 카테고리 24품목.
+반려견 보조케어 · 노령견 · 수술 후 케어. 반려견 보조케어·노령견·수술 후 케어 보조·케어 용품 10개 카테고리 54품목.
 모든 품목 가격은 '별도 문의'입니다. 주문·결제는 받지 않으며, 가격과 상담은 공식 연락처로 안내합니다.
 문의: 주식회사 세보에너지 · 1522-1506 · a01041425098@gmail.com · 대전광역시 대덕구 벚꽃길 116-1
-옥시펫 산소케어 존은 KC 적합등록을 마친 비의료기기 웰니스 장비이며 진단·의료 목적이 아닙니다.
+옥시펫 산소케어 존은 KC 적합등록을 마친 비의료기기 웰니스 장비이며 의료 목적이 아닙니다.
 
 ## 페이지
 - 홈: https://oxypetmall.com/
@@ -16,6 +16,8 @@
 - 노령견 침대·기저귀·배변 케어: https://oxypetmall.com/c/senior.html
 - 옥시펫 산소케어 존: https://oxypetmall.com/c/oxygen.html
 - 케어 가이드·맞춤 제작 안내: https://oxypetmall.com/c/guide.html
+- 위생·배변·구강 케어: https://oxypetmall.com/c/hygiene.html
+- 펫 웰니스·생활 용품: https://oxypetmall.com/c/wellness.html
 
 ## 품목
 - 슬개골 서포트 무릎 보호대 (관절·무릎 보호대) — 별도 문의: https://oxypetmall.com/p/brace-patella.html
@@ -42,3 +44,33 @@
 - 반려견 신체 측정 키트 (케어 가이드·맞춤 제작 안내) — 별도 문의: https://oxypetmall.com/p/guide-measure.html
 - 수제작 공방 협업 프로그램 (케어 가이드·맞춤 제작 안내) — 별도 문의: https://oxypetmall.com/p/guide-workshop.html
 - 보호자 케어 가이드 세트 (케어 가이드·맞춤 제작 안내) — 별도 문의: https://oxypetmall.com/p/guide-carebook.html
+- 팔꿈치 지지 보호대 (관절·무릎 보호대) — 별도 문의: https://oxypetmall.com/p/brace-elbow.html
+- 보호대 교체 안감 패드 세트 (관절·무릎 보호대) — 별도 문의: https://oxypetmall.com/p/brace-liner.html
+- 대형견 XL 4륜 휠체어 (휠체어·보행 보조) — 별도 문의: https://oxypetmall.com/p/wheelchair-xl.html
+- 휠체어 교체용 슬링 시트 (휠체어·보행 보조) — 별도 문의: https://oxypetmall.com/p/wheelchair-sling.html
+- 침대 옆 2단 펫 스텝 (논슬립 계단·슬로프·매트) — 별도 문의: https://oxypetmall.com/p/ramp-bedstep.html
+- 대형 논슬립 러그 (논슬립 계단·슬로프·매트) — 별도 문의: https://oxypetmall.com/p/ramp-rug.html
+- 계단 모서리 쿠션 가드 (논슬립 계단·슬로프·매트) — 별도 문의: https://oxypetmall.com/p/ramp-corner.html
+- 차량 이동 안전 하네스 (리프팅·재활 하네스) — 별도 문의: https://oxypetmall.com/p/harness-car.html
+- 보호자 어깨 분산 리프팅 조끼 (리프팅·재활 하네스) — 별도 문의: https://oxypetmall.com/p/harness-lift.html
+- 부풀림형 회복 넥카라 (수술 후 회복·넥카라·보호복) — 별도 문의: https://oxypetmall.com/p/recovery-collar-inflate.html
+- 여름용 메쉬 회복 보호복 (수술 후 회복·넥카라·보호복) — 별도 문의: https://oxypetmall.com/p/recovery-suit-mesh.html
+- 셀프 접착 회복 랩 밴드 (수술 후 회복·넥카라·보호복) — 별도 문의: https://oxypetmall.com/p/recovery-wrap.html
+- 웨지 체위 쿠션 (노령견 침대·기저귀·배변 케어) — 별도 문의: https://oxypetmall.com/p/senior-wedge.html
+- 볼스터 베드 (등받이 요) (노령견 침대·기저귀·배변 케어) — 별도 문의: https://oxypetmall.com/p/senior-bolster.html
+- 쿨링 젤 매트 (노령견 침대·기저귀·배변 케어) — 별도 문의: https://oxypetmall.com/p/senior-coolmat.html
+- 메모리폼 매트리스 토퍼 (노령견 침대·기저귀·배변 케어) — 별도 문의: https://oxypetmall.com/p/senior-topper.html
+- 산소케어 캡슐 전용 논슬립 바닥 매트 (옥시펫 산소케어 존) — 별도 문의: https://oxypetmall.com/p/oxygen-mat.html
+- 생분해 배변 봉투·디스펜서 세트 (위생·배변·구강 케어) — 별도 문의: https://oxypetmall.com/p/hygiene-poopbag.html
+- 발바닥 세정 컵 (위생·배변·구강 케어) — 별도 문의: https://oxypetmall.com/p/hygiene-pawcup.html
+- 실리콘 목욕 장갑 (위생·배변·구강 케어) — 별도 문의: https://oxypetmall.com/p/hygiene-bathglove.html
+- 극세사 흡수 목욕 타월 (위생·배변·구강 케어) — 별도 문의: https://oxypetmall.com/p/hygiene-towel.html
+- 배변 패드 고정 홀더 (위생·배변·구강 케어) — 별도 문의: https://oxypetmall.com/p/hygiene-padholder.html
+- 셀프 그루밍 브러시 (위생·배변·구강 케어) — 별도 문의: https://oxypetmall.com/p/hygiene-brush.html
+- 구강 클리너 티슈 (위생·배변·구강 케어) — 별도 문의: https://oxypetmall.com/p/hygiene-dental.html
+- 휴대용 물병 겸 컵 (펫 웰니스·생활 용품) — 별도 문의: https://oxypetmall.com/p/wellness-waterbottle.html
+- 접이식 실리콘 식기 (펫 웰니스·생활 용품) — 별도 문의: https://oxypetmall.com/p/wellness-travelbowl.html
+- 쿨링 밴다나 (펫 웰니스·생활 용품) — 별도 문의: https://oxypetmall.com/p/wellness-coolbandana.html
+- 반려견 레인코트 (펫 웰니스·생활 용품) — 별도 문의: https://oxypetmall.com/p/wellness-raincoat.html
+- 노령견 보온 패딩 조끼 (펫 웰니스·생활 용품) — 별도 문의: https://oxypetmall.com/p/wellness-wintervest.html
+- 각인 네임택 (분실 방지) (펫 웰니스·생활 용품) — 별도 문의: https://oxypetmall.com/p/wellness-idtag.html
