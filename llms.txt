@@ -1,6 +1,6 @@
 # 옥시펫몰 (OXYPET MALL) — 비공개 미리보기 · noindex, nofollow
 
-반려견 보조케어 · 노령견 · 수술 후 케어. 반려견 보조케어·노령견·수술 후 케어 보조·케어 용품 10개 카테고리 54품목.
+반려견 보조케어 · 노령견 · 수술 후 케어. 반려견 보조케어·노령견·수술 후 케어 보조·케어 용품 12개 카테고리 84품목.
 모든 품목 가격은 '별도 문의'입니다. 주문·결제는 받지 않으며, 가격과 상담은 공식 연락처로 안내합니다.
 문의: 주식회사 세보에너지 · 1522-1506 · a01041425098@gmail.com · 대전광역시 대덕구 벚꽃길 116-1
 옥시펫 산소케어 존은 KC 적합등록을 마친 비의료기기 웰니스 장비이며 의료 목적이 아닙니다.
@@ -18,6 +18,8 @@
 - 케어 가이드·맞춤 제작 안내: https://oxypetmall.com/c/guide.html
 - 위생·배변·구강 케어: https://oxypetmall.com/c/hygiene.html
 - 펫 웰니스·생활 용품: https://oxypetmall.com/c/wellness.html
+- 급식·급수: https://oxypetmall.com/c/dining.html
+- 산책·외출 안전: https://oxypetmall.com/c/outdoor.html
 
 ## 품목
 - 슬개골 서포트 무릎 보호대 (관절·무릎 보호대) — 별도 문의: https://oxypetmall.com/p/brace-patella.html
@@ -74,3 +76,33 @@
 - 반려견 레인코트 (펫 웰니스·생활 용품) — 별도 문의: https://oxypetmall.com/p/wellness-raincoat.html
 - 노령견 보온 패딩 조끼 (펫 웰니스·생활 용품) — 별도 문의: https://oxypetmall.com/p/wellness-wintervest.html
 - 각인 네임택 (분실 방지) (펫 웰니스·생활 용품) — 별도 문의: https://oxypetmall.com/p/wellness-idtag.html
+- 어깨 지지 보호대 (관절·무릎 보호대) — 별도 문의: https://oxypetmall.com/p/brace-shoulder.html
+- 휠체어 수납 가방 (휠체어·보행 보조) — 별도 문의: https://oxypetmall.com/p/wheelchair-bag.html
+- 휠체어 방수 커버 (휠체어·보행 보조) — 별도 문의: https://oxypetmall.com/p/wheelchair-raincover.html
+- 문턱 넘기 경사판 (논슬립 계단·슬로프·매트) — 별도 문의: https://oxypetmall.com/p/ramp-threshold.html
+- 스텝인 데일리 하네스 (리프팅·재활 하네스) — 별도 문의: https://oxypetmall.com/p/harness-stepin.html
+- Y자형 산책 하네스 (리프팅·재활 하네스) — 별도 문의: https://oxypetmall.com/p/harness-ypack.html
+- 복부 보호 밴드 (수술 후 회복·넥카라·보호복) — 별도 문의: https://oxypetmall.com/p/recovery-bellyband.html
+- 회복 넥카라 교체 커버 (수술 후 회복·넥카라·보호복) — 별도 문의: https://oxypetmall.com/p/recovery-collarcover.html
+- 노령견 보온 담요 (노령견 침대·기저귀·배변 케어) — 별도 문의: https://oxypetmall.com/p/senior-blanket.html
+- 이동용 정형 매트 (노령견 침대·기저귀·배변 케어) — 별도 문의: https://oxypetmall.com/p/senior-orthomat.html
+- 턱 받침 쿠션 (노령견 침대·기저귀·배변 케어) — 별도 문의: https://oxypetmall.com/p/senior-chinpillow.html
+- 방석 교체 커버 (노령견 침대·기저귀·배변 케어) — 별도 문의: https://oxypetmall.com/p/senior-cushioncover.html
+- 산소케어 캡슐 전용 방수 커버 (옥시펫 산소케어 존) — 별도 문의: https://oxypetmall.com/p/oxygen-cover.html
+- 안전 가드 손톱깎이 (위생·배변·구강 케어) — 별도 문의: https://oxypetmall.com/p/hygiene-nailclipper.html
+- 라운드팁 미용 가위 세트 (위생·배변·구강 케어) — 별도 문의: https://oxypetmall.com/p/hygiene-scissors.html
+- 반려견 털 제거 롤러 (위생·배변·구강 케어) — 별도 문의: https://oxypetmall.com/p/hygiene-lintroller.html
+- 반려견 클리닝 물티슈 (위생·배변·구강 케어) — 별도 문의: https://oxypetmall.com/p/hygiene-wipes.html
+- 워터리스 클리닝 폼 (위생·배변·구강 케어) — 별도 문의: https://oxypetmall.com/p/hygiene-waterless.html
+- 디탱글러 빗 (위생·배변·구강 케어) — 별도 문의: https://oxypetmall.com/p/hygiene-comb.html
+- 반려견 냄새 케어 미스트 (위생·배변·구강 케어) — 별도 문의: https://oxypetmall.com/p/hygiene-deomist.html
+- 높이 조절 식기 스탠드 (급식·급수) — 별도 문의: https://oxypetmall.com/p/dining-stand.html
+- 경사형 미끄럼 방지 식기 (급식·급수) — 별도 문의: https://oxypetmall.com/p/dining-tiltbowl.html
+- 흡수 논슬립 식기 매트 (급식·급수) — 별도 문의: https://oxypetmall.com/p/dining-mat.html
+- 예약형 자동 급식기 (급식·급수) — 별도 문의: https://oxypetmall.com/p/dining-autofeeder.html
+- 반려견 우산 (산책·외출 안전) — 별도 문의: https://oxypetmall.com/p/outdoor-umbrella.html
+- 쿨링 조끼 (산책·외출 안전) — 별도 문의: https://oxypetmall.com/p/outdoor-coolvest.html
+- 차량 시트 커버 (산책·외출 안전) — 별도 문의: https://oxypetmall.com/p/outdoor-carseatcover.html
+- 야간 반사 안전 조끼 (산책·외출 안전) — 별도 문의: https://oxypetmall.com/p/outdoor-reflectvest.html
+- 등산용 백팩 캐리어 (산책·외출 안전) — 별도 문의: https://oxypetmall.com/p/outdoor-backpack.html
+- 노즈워크 스누플 매트 (펫 웰니스·생활 용품) — 별도 문의: https://oxypetmall.com/p/wellness-snufflemat.html

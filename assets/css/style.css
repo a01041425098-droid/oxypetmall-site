@@ -358,3 +358,9 @@ table{border-collapse:collapse}
   .detail-grid h2{font-size:22px}
   .product-art figcaption{font-size:12.5px}
 }
+
+/* 2027-01-02: 카테고리 12축(전체 포함 13개 메뉴) — 데스크톱 1280에서 한 줄에 모두 보이도록 간격 조정 */
+@media (min-width:1081px){
+  .catnav a{padding:0 9px;font-size:14px}
+  .catnav a.on::after{left:9px;right:9px}
+}
