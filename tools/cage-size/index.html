@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>강아지·고양이 케이지 크기 참고표 (무료) | 옥시펫몰</title>
+<meta name="description" content="체중을 입력하면 소형·중형·대형견과 고양이의 휴식·거주 케이지와 이동장 참고 치수를 바로 보여 드리는 무료 도구입니다. 체중·체장 기준 참고표와 재는 방법을 함께 안내합니다.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#faf7f1">
+<link rel="canonical" href="https://oxypetmall.com/tools/cage-size/">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/Pretendard-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/Pretendard-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="옥시펫몰">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="강아지·고양이 케이지 크기 참고표 (무료) | 옥시펫몰">
+<meta property="og:description" content="체중을 입력하면 소형·중형·대형견과 고양이의 휴식·거주 케이지와 이동장 참고 치수를 바로 보여 드리는 무료 도구입니다. 체중·체장 기준 참고표와 재는 방법을 함께 안내합니다.">
+<meta property="og:url" content="https://oxypetmall.com/tools/cage-size/">
+<meta property="og:image" content="https://oxypetmall.com/assets/img/p/hero-bed.webp">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+.cg-calc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 30px 28px;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:28px;align-items:stretch}
+.cg-form{min-width:0}
+.cg-form h2{font-size:clamp(23px,2.5vw,29px);line-height:1.36}
+.cg-lead{margin-top:8px;font-size:16px;line-height:1.8;color:var(--ink-2)}
+.cg-field{margin-top:20px}
+.cg-label{display:block;font-size:14.5px;font-weight:700;color:var(--green-d);margin-bottom:8px;letter-spacing:.01em}
+.cg-seg{display:inline-flex;background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px}
+.cg-seg-btn{min-height:46px;padding:0 22px;border:0;border-radius:9px;background:transparent;font-weight:700;font-size:16px;color:var(--ink-2)}
+.cg-seg-btn.on{background:var(--green);color:#fff}
+.cg-weight-row{display:flex;align-items:center;gap:8px;max-width:340px}
+.cg-stepbtn{width:52px;height:52px;border:1.5px solid var(--line-2);border-radius:10px;background:#fff;font-size:24px;font-weight:700;line-height:1;color:var(--green-d);flex:0 0 auto}
+.cg-stepbtn:hover{border-color:var(--green);background:#f4f7f2}
+#cageWeight{flex:1 1 auto;min-width:0;height:52px;border:1.5px solid var(--line-2);border-radius:10px;text-align:center;font:inherit;font-size:22px;font-weight:700;color:var(--ink);background:#fff;-moz-appearance:textfield}
+#cageWeight::-webkit-outer-spin-button,#cageWeight::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.cg-unit{font-weight:700;font-size:18px;color:var(--ink-2)}
+.cg-hint{margin-top:8px;font-size:14px;color:var(--muted);line-height:1.7}
+.cg-result{min-width:0;background:#f8f4ea;border:1px solid #e6dcc6;border-radius:16px;padding:24px 24px 22px;display:flex;flex-direction:column}
+.cg-result-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.cg-result-top .who{font-size:14px;font-weight:700;color:var(--green-d);background:var(--green-s);border-radius:999px;padding:4px 12px}
+.cg-result-top h3{font-size:23px;line-height:1.35}
+.cg-dims{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.cg-dim{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;min-width:0}
+.cg-dim small{display:block;font-size:13px;font-weight:700;color:var(--muted)}
+.cg-dim strong{display:block;margin-top:4px;font-size:clamp(19px,2vw,23px);color:var(--green-d);line-height:1.3;white-space:nowrap}
+.cg-dim span{display:block;margin-top:2px;font-size:13px;color:var(--muted)}
+.cg-len{margin-top:12px;font-size:14.5px;color:var(--ink-2);line-height:1.72}
+.cg-len strong{color:var(--ink)}
+.cg-warn{margin-top:12px;font-size:14.5px;line-height:1.75;color:#6b5528;background:#fff;border:1px dashed #d8c6a4;border-radius:10px;padding:12px 14px}
+.cg-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.cg-actions .btn{flex:1 1 200px;min-height:48px;font-size:15px;padding:0 14px}
+.cg-more{margin-top:12px;font-size:14px;color:var(--muted);line-height:1.7}
+.cg-more a{color:var(--green);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.cg-axis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.cg-axis div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.cg-axis b{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:8px;background:var(--green-s);color:var(--green-d);font-size:14px;margin-right:6px}
+.cg-axis strong{font-size:16px}
+.cg-axis span{display:block;margin-top:4px;font-size:14px;color:var(--muted);line-height:1.65}
+.cg-sub{font-size:clamp(20px,2.2vw,24px);margin:38px 0 14px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cg-sub:first-of-type{margin-top:0}
+.cg-sub em{font-style:normal;font-size:12.5px;font-weight:700;color:var(--tan);letter-spacing:.08em}
+.cg-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff;-webkit-overflow-scrolling:touch}
+.cg-table{width:100%;min-width:820px;border-collapse:collapse;font-size:15.5px}
+.cg-table th,.cg-table td{padding:14px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle;line-height:1.55}
+.cg-table thead th{background:#f4efe3;font-size:14px;color:var(--ink);white-space:nowrap}
+.cg-table thead th small{display:block;font-size:12px;font-weight:600;color:var(--muted)}
+.cg-table tbody th{font-weight:700;color:var(--ink);white-space:nowrap}
+.cg-table tbody tr:last-child th,.cg-table tbody tr:last-child td{border-bottom:0}
+.cg-table tbody tr.is-sel{background:#f1f6f1}
+.cg-table td.num{font-variant-numeric:tabular-nums;font-weight:700;color:var(--green-d);white-space:nowrap}
+.cg-table td.tip{font-size:13.5px;color:var(--muted);line-height:1.65;min-width:180px}
+.cg-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cg-stepcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 20px 18px}
+.cg-stepcard .n{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;font-size:14px;margin-bottom:8px}
+.cg-stepcard strong{display:block;font-size:17.5px}
+.cg-stepcard span{display:block;margin-top:4px;font-size:15px;line-height:1.72;color:var(--ink-2)}
+@media (max-width:1024px){
+  .cg-calc{grid-template-columns:1fr;padding:24px 20px}
+  .cg-steps{grid-template-columns:1fr}
+}
+@media (max-width:680px){
+  .cg-calc{padding:20px 16px}
+  .cg-dims{grid-template-columns:1fr}
+  .cg-axis{grid-template-columns:1fr}
+  .cg-stepbtn{width:46px;height:46px}
+  .cg-seg{width:100%}
+  .cg-seg-btn{flex:1 1 0;padding:0 10px}
+  .cg-weight-row{max-width:none}
+  .cg-result{padding:18px 16px}
+  .cg-table{min-width:760px;font-size:14.5px}
+}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://oxypetmall.com/#org", "name": "옥시펫몰", "alternateName": "OXYPET MALL", "url": "https://oxypetmall.com/", "legalName": "주식회사 세보에너지", "telephone": "1522-1506", "email": "a01041425098@gmail.com", "address": {"@type": "PostalAddress", "streetAddress": "벚꽃길 116-1", "addressLocality": "대덕구, 대전광역시", "addressRegion": "대전광역시", "addressCountry": "KR"}}, {"@type": "WebSite", "@id": "https://oxypetmall.com/#website", "url": "https://oxypetmall.com/", "name": "옥시펫몰", "inLanguage": "ko", "publisher": {"@id": "https://oxypetmall.com/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://oxypetmall.com/"}, {"@type": "ListItem", "position": 2, "name": "케어 가이드·맞춤 제작 안내", "item": "https://oxypetmall.com/c/guide.html"}, {"@type": "ListItem", "position": 3, "name": "케이지 크기 참고표", "item": "https://oxypetmall.com/tools/cage-size/"}]}, {"@type": "WebApplication", "name": "강아지·고양이 케이지 크기 참고표", "url": "https://oxypetmall.com/tools/cage-size/", "applicationCategory": "UtilityApplication", "operatingSystem": "웹 브라우저", "inLanguage": "ko", "isAccessibleForFree": true, "publisher": {"@id": "https://oxypetmall.com/#org"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "체중만 입력하면 정확한가요?", "acceptedAnswer": {"@type": "Answer", "text": "체중은 빠르게 가늠하는 출발점입니다. 같은 체중이라도 체형이 달라 케이지 크기가 달라질 수 있습니다. 정확하게는 체장(코끝~꼬리 시작)과 서 있는 키를 재어 표의 실측 기준과 함께 확인해 주세요. 실제 적합 여부는 개체별 체형과 원장님 상담으로 확인해 주세요."}}, {"@type": "Question", "name": "케이지는 크면 클수록 좋은가요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 안에서 서고 돌고 누울 수 있을 만큼이면 충분하고, 너무 넓으면 배변 훈련 중인 아이가 한쪽에 볼일을 보고 다른 쪽에서 자는 일이 생길 수 있습니다. 성견 크기를 고르고 자라는 동안 칸막이로 넓이를 조절하는 방법이 좋습니다."}}, {"@type": "Question", "name": "고양이 케이지는 어떤 형태가 좋나요?", "acceptedAnswer": {"@type": "Answer", "text": "고양이는 위쪽 공간을 좋아해 선반·해먹이 있는 2단 구조가 도움이 됩니다. 표의 1단 기준 참고 치수에 높이를 더한 선반형을 참고해 보세요. 이동장은 서고 돌 수 있는 높이와 단단한 잠금장치가 있는 제품을 고르세요."}}, {"@type": "Question", "name": "이동장은 어떤 기준으로 고르나요?", "acceptedAnswer": {"@type": "Answer", "text": "아이가 안에서 서고 한 바퀴 돌고 편히 누울 수 있어야 합니다. 비행기·기차·버스는 운송사마다 크기 규정이 달라 출발 전에 꼭 확인해 주세요."}}, {"@type": "Question", "name": "맞춤 제작이나 호환 치수는 어떻게 확인하나요?", "acceptedAnswer": {"@type": "Answer", "text": "케이지·방석·커버·넥카라 등은 아이의 실측 치수에 맞춰 상담으로 안내합니다. 전화 1522-1506 또는 이메일 a01041425098@gmail.com로 체중·체장·서 있는 키를 알려 주시면 조건에 맞는 치수를 함께 확인해 드립니다."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+<div class="topbar"><div class="wrap"><span><em>비공개 미리보기</em> · 주문과 결제는 받지 않습니다. 가격과 상담은 공식 연락처로 안내해 드립니다.</span><a href="tel:1522-1506">1522-1506</a></div></div>
+<header class="site-head">
+  <div class="wrap head-main">
+    <a class="brand" href="../../index.html" aria-label="옥시펫몰 홈"><svg viewBox="0 0 64 64" width="40" height="40" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#26493c"/><path d="M20 44c0-8 5-13 12-13s12 5 12 13" fill="none" stroke="#f2e6cf" stroke-width="3.4" stroke-linecap="round"/><circle cx="23" cy="25" r="4.2" fill="#f2e6cf"/><circle cx="32" cy="20.5" r="4.2" fill="#f2e6cf"/><circle cx="41" cy="25" r="4.2" fill="#f2e6cf"/><path d="M32 50v6" stroke="#f2e6cf" stroke-width="3.4" stroke-linecap="round"/></svg><span class="brand-txt"><span class="brand-name">옥시펫몰</span><span class="brand-sub">OXYPET MALL</span></span></a>
+    <form class="head-search" action="../../shop/index.html" method="get" role="search">
+      <input type="search" name="q" placeholder="찾으시는 용품 (예: 넥카라)" aria-label="품목 검색">
+      <button type="submit">찾기</button>
+    </form>
+    <div class="head-actions">
+      <a class="head-tel" href="tel:1522-1506"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span><small>상담 전화</small>1522-1506</span></a>
+      <button class="icon-btn" type="button" data-drawer-open aria-label="메뉴 열기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="catnav" aria-label="카테고리 메뉴">
+    <div class="wrap">
+      <ul>
+        <li><a href="../../shop/index.html">전체 품목</a></li>
+        <li><a href="../../c/brace.html">관절·보호대</a></li>
+        <li><a href="../../c/wheelchair.html">휠체어</a></li>
+        <li><a href="../../c/ramp.html">계단·매트</a></li>
+        <li><a href="../../c/harness.html">하네스</a></li>
+        <li><a href="../../c/recovery.html">회복 케어</a></li>
+        <li><a href="../../c/senior.html">노령견 케어</a></li>
+        <li><a href="../../c/oxygen.html">산소케어 존</a></li>
+        <li><a href="../../c/guide.html" class="on">가이드·맞춤</a></li>
+        <li><a href="../../c/hygiene.html">위생·구강</a></li>
+        <li><a href="../../c/wellness.html">웰니스·생활</a></li>
+        <li><a href="../../c/dining.html">급식·급수</a></li>
+        <li><a href="../../c/outdoor.html">외출·산책</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-bg" data-drawer-close></div>
+  <div class="drawer-panel" role="dialog" aria-label="메뉴">
+    <div class="drawer-head"><strong>옥시펫몰 메뉴</strong><button class="drawer-close" type="button" data-drawer-close aria-label="메뉴 닫기">×</button></div>
+    <form action="../../shop/index.html" method="get" role="search">
+      <input type="search" name="q" placeholder="찾으시는 용품" aria-label="품목 검색">
+      <button type="submit">찾기</button>
+    </form>
+    <nav class="drawer-menu" aria-label="모바일 메뉴">
+      <a href="../../shop/index.html"><span>전체 품목</span><small>84</small></a>
+      <a class="d-cat" href="../../c/brace.html"><span>관절·무릎 보호대</span><small>6품목</small></a>
+      <a class="d-cat" href="../../c/wheelchair.html"><span>휠체어·보행 보조</span><small>7품목</small></a>
+      <a class="d-cat" href="../../c/ramp.html"><span>논슬립 계단·슬로프·매트</span><small>7품목</small></a>
+      <a class="d-cat" href="../../c/harness.html"><span>리프팅·재활 하네스</span><small>7품목</small></a>
+      <a class="d-cat" href="../../c/recovery.html"><span>수술 후 회복·넥카라·보호복</span><small>8품목</small></a>
+      <a class="d-cat" href="../../c/senior.html"><span>노령견 침대·기저귀·배변 케어</span><small>11품목</small></a>
+      <a class="d-cat" href="../../c/oxygen.html"><span>옥시펫 산소케어 존</span><small>5품목</small></a>
+      <a class="d-cat" href="../../c/guide.html"><span>케어 가이드·맞춤 제작 안내</span><small>3품목</small></a>
+      <a class="d-cat" href="../../c/hygiene.html"><span>위생·배변·구강 케어</span><small>14품목</small></a>
+      <a class="d-cat" href="../../c/wellness.html"><span>펫 웰니스·생활 용품</span><small>7품목</small></a>
+      <a class="d-cat" href="../../c/dining.html"><span>급식·급수</span><small>4품목</small></a>
+      <a class="d-cat" href="../../c/outdoor.html"><span>산책·외출 안전</span><small>5품목</small></a>
+    </nav>
+    <div class="drawer-foot">
+      <a class="btn btn-green" href="tel:1522-1506"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> 전화 상담 1522-1506</a>
+      <a class="btn btn-line" href="mailto:a01041425098@gmail.com">이메일 문의</a>
+      <p style="font-size:13.5px;color:#7d776c;margin-top:8px;line-height:1.75">주식회사 세보에너지<br>대전광역시 대덕구 벚꽃길 116-1</p>
+    </div>
+  </div>
+</aside>
+<main id="main">
+<div class="page-head">
+  <div class="wrap">
+    <nav class="crumb" aria-label="위치"><a href="../../index.html">홈</a><span>&gt;</span><a href="../../c/guide.html">케어 가이드·맞춤 제작 안내</a><span>&gt;</span>케이지 크기 참고표</nav>
+    <span class="kicker">Free Tool · 무료 참고 도구</span>
+    <h1>강아지·고양이 케이지 크기 참고표</h1>
+    <p class="desc">집 안에서 쉬는 휴식 공간과 외출할 때 쓰는 이동장. 크기를 고를 때 가장 먼저 보는 것이 체중입니다. 소형·중형·대형견과 고양이의 체중·체장을 기준으로 일반적인 웰니스·이동장 참고 치수를 정리했습니다. 원장님 상담 전에 대략적인 크기를 잡아 보는 무료 참고표입니다.</p>
+    <p class="notice-line">무료 참고 도구 · 회원가입·설치 없음 · 입력한 체중은 서버로 보내지 않고 이 브라우저에서만 계산합니다.</p>
+  </div>
+</div>
+
+<section class="sec" id="finder" style="padding-top:36px">
+  <div class="wrap">
+    <div class="cg-calc">
+      <div class="cg-form">
+        <span class="kicker">Cage Size Finder</span>
+        <h2>체중을 넣으면 참고 치수가 바로 나옵니다</h2>
+        <p class="cg-lead">아이 구분(강아지·고양이)을 고르고 최근 체중을 넣어 주세요. 체중 구간에 맞는 휴식·거주 케이지와 이동장의 안쪽 참고 치수를 보여 드립니다.</p>
+        <div class="cg-field">
+          <span class="cg-label" id="cgKindLabel">1. 구분</span>
+          <div class="cg-seg" role="group" aria-labelledby="cgKindLabel">
+            <button type="button" class="cg-seg-btn on" data-kind="dog" aria-pressed="true">강아지</button>
+            <button type="button" class="cg-seg-btn" data-kind="cat" aria-pressed="false">고양이</button>
+          </div>
+        </div>
+        <div class="cg-field">
+          <label class="cg-label" for="cageWeight">2. 최근 체중 (kg)</label>
+          <div class="cg-weight-row">
+            <button type="button" class="cg-stepbtn" data-step="-0.5" aria-label="체중 0.5kg 줄이기">−</button>
+            <input type="number" id="cageWeight" inputmode="decimal" min="0.5" max="120" step="0.5" value="5" aria-describedby="cageWeightHint">
+            <span class="cg-unit">kg</span>
+            <button type="button" class="cg-stepbtn" data-step="0.5" aria-label="체중 0.5kg 늘리기">+</button>
+          </div>
+          <p class="cg-hint" id="cageWeightHint">최근에 잰 체중이 가장 정확합니다. 모르시면 대략적인 값을 넣어 보셔도 됩니다.</p>
+        </div>
+      </div>
+      <div class="cg-result" id="cageResult" aria-live="polite">
+        <div class="cg-result-top">
+          <span class="who" id="cgWho">강아지 · 5kg</span>
+          <h3 id="cgBand">소형견</h3>
+        </div>
+        <div class="cg-dims">
+          <div class="cg-dim"><small>휴식·거주 케이지 (안쪽)</small><strong id="cgCage">55 × 40 × 50</strong><span>가로 × 세로 × 높이 · cm</span></div>
+          <div class="cg-dim"><small>이동장 참고 (안쪽)</small><strong id="cgCarrier">48 × 32 × 32</strong><span>가로 × 세로 × 높이 · cm</span></div>
+        </div>
+        <p class="cg-len"><strong>체장 참고</strong> · <span id="cgLen">30~38cm</span><br><span id="cgTip">몸이 길거나 통통한 아이는 한 치수 위가 맞을 수 있습니다.</span></p>
+        <p class="cg-warn">※ 실제 착용·거주 적합 여부는 개체별 체형·원장님 상담 확인이 필요합니다. 같은 체중이라도 다리 길이·몸통 길이·귀 높이에 따라 한 치수 위가 맞을 수 있습니다.</p>
+        <div class="cg-actions">
+          <a class="btn btn-green" href="tel:1522-1506"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> 전화 상담 1522-1506</a>
+          <a class="btn btn-line" href="mailto:a01041425098@gmail.com?subject=[옥시펫몰 문의] 케이지 크기·맞춤 제작 상담&amp;body=안녕하세요. 옥시펫몰 케이지 크기·맞춤 제작 문의드립니다.
+
+- 아이 구분(강아지/고양이): 
+- 체중: 
+- 체장(코끝~꼬리 시작): 
+- 서 있는 키: 
+- 생각하는 케이지·이동장 종류: 
+
+답변 부탁드립니다.">맞춤 제작·호환 치수 문의</a>
+        </div>
+        <p class="cg-more">맞춤 제작·호환 치수(케이지·방석·커버·넥카라 등)는 상담으로 안내합니다. · <a href="#cageTable">전체 참고표 보기 ↓</a></p>
+      </div>
+    </div>
+    <div class="cg-axis">
+      <div><b>W</b><strong>가로 (길이)</strong><span>아이가 몸을 뻗어 누울 수 있는 앞뒤 방향 길이입니다.</span></div>
+      <div><b>D</b><strong>세로 (폭)</strong><span>몸을 돌 수 있는 좌우 폭입니다. 어깨 너비의 두 배 안팎을 참고합니다.</span></div>
+      <div><b>H</b><strong>높이</strong><span>고개를 숙이지 않고 설 수 있는 높이입니다. 방석을 깐 뒤 기준으로 봅니다.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-white" id="cageTable">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Size Reference</span>
+      <h2>체중·체장 기준 참고 치수 표</h2>
+      <p>표의 치수는 모두 <strong>케이지 안쪽 기준</strong>이며 가로 × 세로 × 높이(cm) 순서입니다. 휴식·거주 케이지는 집에서 하루 중 편히 쉬는 공간 기준으로, 방석과 물그릇 자리를 조금 더 넣은 넉넉한 값입니다. 이동장은 아이가 서고 돌고 누울 수 있는 최소에 가까운 값입니다.</p>
+    </div>
+
+    <h3 class="cg-sub">강아지 <em>소형 · 중형 · 대형견</em></h3>
+    <div class="cg-table-wrap" role="region" aria-label="강아지 케이지 크기 참고표" tabindex="0">
+      <table class="cg-table">
+        <thead><tr><th scope="col">구분</th><th scope="col">체중</th><th scope="col">체장 참고<small>코끝~꼬리 시작</small></th><th scope="col">휴식·거주 케이지<small>안쪽 · 가로×세로×높이 (cm)</small></th><th scope="col">이동장 참고<small>안쪽 · 가로×세로×높이 (cm)</small></th><th scope="col">살펴볼 점</th></tr></thead>
+        <tbody>
+<tr class="cg-row" data-kind="dog" data-id="d1"><th scope="row">초소형견</th><td>3kg 미만</td><td>25~30cm</td><td class="num">45 × 35 × 40</td><td class="num">38 × 28 × 28</td><td class="tip">기내 동반 이동장은 항공사 소프트백 규정을 함께 확인하세요.</td></tr>
+<tr class="cg-row" data-kind="dog" data-id="d2"><th scope="row">소형견</th><td>3~6kg</td><td>30~38cm</td><td class="num">55 × 40 × 50</td><td class="num">48 × 32 × 32</td><td class="tip">몸이 길거나 통통한 아이는 한 치수 위가 맞을 수 있습니다.</td></tr>
+<tr class="cg-row" data-kind="dog" data-id="d3"><th scope="row">소형~중형견</th><td>6~10kg</td><td>38~48cm</td><td class="num">65 × 45 × 55</td><td class="num">58 × 40 × 40</td><td class="tip">경계 체중이면 넉넉한 쪽(한 치수 위)을 권합니다.</td></tr>
+<tr class="cg-row" data-kind="dog" data-id="d4"><th scope="row">중형견</th><td>10~20kg</td><td>48~62cm</td><td class="num">80 × 55 × 65</td><td class="num">72 × 48 × 50</td><td class="tip">다리가 긴 아이는 높이를 한 치수 더 여유 있게 봅니다.</td></tr>
+<tr class="cg-row" data-kind="dog" data-id="d5"><th scope="row">중대형견</th><td>20~30kg</td><td>62~75cm</td><td class="num">95 × 65 × 75</td><td class="num">85 × 56 × 60</td><td class="tip">차량 이동은 트렁크·좌석 폭을 먼저 재어 보세요.</td></tr>
+<tr class="cg-row" data-kind="dog" data-id="d6"><th scope="row">대형견</th><td>30~45kg</td><td>75~90cm</td><td class="num">110 × 75 × 85</td><td class="num">98 × 64 × 70</td><td class="tip">케이지 무게와 접이식 여부도 함께 살펴보세요.</td></tr>
+<tr class="cg-row" data-kind="dog" data-id="d7"><th scope="row">초대형견</th><td>45kg 이상</td><td>90cm 이상</td><td class="num">125 × 85 × 95</td><td class="num">115 × 72 × 80</td><td class="tip">항공 이동은 항공사·기종별 규정을 먼저 확인하세요.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="cg-sub">고양이 <em>1단 기준 · 선반형은 높이 추가</em></h3>
+    <div class="cg-table-wrap" role="region" aria-label="고양이 케이지 크기 참고표" tabindex="0">
+      <table class="cg-table">
+        <thead><tr><th scope="col">구분</th><th scope="col">체중</th><th scope="col">체장 참고<small>코끝~꼬리 시작</small></th><th scope="col">휴식·거주 케이지<small>안쪽 · 가로×세로×높이 (cm)</small></th><th scope="col">이동장 참고<small>안쪽 · 가로×세로×높이 (cm)</small></th><th scope="col">살펴볼 점</th></tr></thead>
+        <tbody>
+<tr class="cg-row" data-kind="cat" data-id="c1"><th scope="row">소형묘</th><td>3kg 미만</td><td>30cm 내외</td><td class="num">50 × 40 × 50</td><td class="num">35 × 25 × 25</td><td class="tip">1단 기준입니다. 위쪽 선반을 두면 높이 80cm 안팎도 좋습니다.</td></tr>
+<tr class="cg-row" data-kind="cat" data-id="c2"><th scope="row">성묘</th><td>3~5kg</td><td>35~45cm</td><td class="num">60 × 45 × 60</td><td class="num">42 × 28 × 28</td><td class="tip">2단 선반형이면 높이 90~110cm를 권합니다.</td></tr>
+<tr class="cg-row" data-kind="cat" data-id="c3"><th scope="row">대형묘</th><td>5~8kg</td><td>45~52cm</td><td class="num">75 × 55 × 70</td><td class="num">50 × 35 × 35</td><td class="tip">2단 선반형이면 높이 110~130cm를 권합니다.</td></tr>
+<tr class="cg-row" data-kind="cat" data-id="c4"><th scope="row">초대형묘</th><td>8kg 이상</td><td>52cm 이상</td><td class="num">90 × 60 × 80</td><td class="num">58 × 40 × 40</td><td class="tip">2단 선반형이면 높이 120cm 이상을 권합니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note" style="margin-top:24px"><strong>읽는 법</strong> · 표는 체중과 평균적인 체장으로 잡은 일반 참고치입니다. 경계 체중이거나 다리·몸통이 긴 아이는 한 치수 위를 권합니다. 실제 착용·거주 적합 여부는 개체별 체형·원장님 상담 확인이 필요합니다. 상담 때 아이의 체중·체장·서 있는 키를 알려 주시면 맞춤 제작·호환 치수를 함께 확인해 드립니다.</div>
+  </div>
+</section>
+
+<section class="sec" id="measure">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">How to Measure</span>
+      <h2>재는 방법과 실측 기준</h2>
+      <p>줄자가 있으면 3가지만 재어 보세요. 체중은 출발점이고, 정확한 크기는 실측값으로 정합니다.</p>
+    </div>
+    <div class="cg-steps">
+      <div class="cg-stepcard"><span class="n">1</span><strong>체장 재기</strong><span>자연스럽게 선 자세에서 코끝부터 꼬리가 시작되는 지점까지 잽니다. 꼬리 끝은 빼고 재요.</span></div>
+      <div class="cg-stepcard"><span class="n">2</span><strong>서 있는 키 재기</strong><span>바닥에서 머리 꼭대기까지 잽니다. 귀가 쭉 선 아이는 귀 끝까지 재요.</span></div>
+      <div class="cg-stepcard"><span class="n">3</span><strong>어깨 너비 재기</strong><span>가장 넓은 어깨 부분의 가로 폭을 잽니다. 이동장 폭은 이 값의 두 배 안팎이 참고가 됩니다.</span></div>
+    </div>
+    <div class="detail-grid" style="border-top:0;padding-top:26px;margin-top:8px">
+      <div>
+        <h2 style="font-size:22px">실측 기준 한 줄 공식</h2>
+        <ul class="check-list">
+          <li>케이지 안쪽 길이 = 체장 + 8~10cm</li>
+          <li>케이지 안쪽 높이 = 서 있는 키 + 5~10cm (두꺼운 방석을 깔면 그 두께만큼 더)</li>
+          <li>케이지 안쪽 폭 = 어깨 너비 × 2 안팎, 또는 길이의 60~70%</li>
+        </ul>
+        <p class="note" style="margin-top:18px">항공·기차·버스 이동은 운송사마다 크기 규정이 다릅니다. 예약 전에 운송사 안내를 꼭 확인해 주세요.</p>
+      </div>
+      <div>
+        <h2 style="font-size:22px">고르시기 전에 확인하세요</h2>
+        <ul class="check-list">
+          <li>제품에 적힌 크기는 대부분 바깥 치수입니다. 안쪽 치수와 방석을 깐 뒤 높이를 확인하세요.</li>
+          <li>케이지 안에서 서기·돌기·누워 발 뻗기 세 가지가 편해야 합니다.</li>
+          <li>너무 큰 케이지는 배변 훈련 중인 아이가 한쪽에 볼일을 보게 할 수 있습니다. 칸막이로 넓이를 조절하세요.</li>
+          <li>같은 체중이라도 다리 길이·몸통 길이·귀 높이가 다릅니다. 표와 실측값이 다르면 실측을 우선하세요.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-soft" id="faq">
+  <div class="wrap">
+    <div class="sec-head"><span class="kicker">FAQ</span><h2>자주 묻는 질문</h2></div>
+    <div class="faq">
+      <details><summary>체중만 입력하면 정확한가요?</summary><div class="ans">체중은 빠르게 가늠하는 출발점입니다. 같은 체중이라도 체형이 달라 케이지 크기가 달라질 수 있습니다. 정확하게는 체장(코끝~꼬리 시작)과 서 있는 키를 재어 표의 실측 기준과 함께 확인해 주세요. 실제 적합 여부는 개체별 체형과 원장님 상담으로 확인해 주세요.</div></details>
+      <details><summary>케이지는 크면 클수록 좋은가요?</summary><div class="ans">아닙니다. 안에서 서고 돌고 누울 수 있을 만큼이면 충분하고, 너무 넓으면 배변 훈련 중인 아이가 한쪽에 볼일을 보고 다른 쪽에서 자는 일이 생길 수 있습니다. 성견 크기를 고르고 자라는 동안 칸막이로 넓이를 조절하는 방법이 좋습니다.</div></details>
+      <details><summary>고양이 케이지는 어떤 형태가 좋나요?</summary><div class="ans">고양이는 위쪽 공간을 좋아해 선반·해먹이 있는 2단 구조가 도움이 됩니다. 표의 1단 기준 참고 치수에 높이를 더한 선반형을 참고해 보세요. 이동장은 서고 돌 수 있는 높이와 단단한 잠금장치가 있는 제품을 고르세요.</div></details>
+      <details><summary>이동장은 어떤 기준으로 고르나요?</summary><div class="ans">아이가 안에서 서고 한 바퀴 돌고 편히 누울 수 있어야 합니다. 비행기·기차·버스는 운송사마다 크기 규정이 달라 출발 전에 꼭 확인해 주세요.</div></details>
+      <details><summary>맞춤 제작이나 호환 치수는 어떻게 확인하나요?</summary><div class="ans">케이지·방석·커버·넥카라 등은 아이의 실측 치수에 맞춰 상담으로 안내합니다. 전화 1522-1506 또는 이메일 a01041425098@gmail.com로 체중·체장·서 있는 키를 알려 주시면 조건에 맞는 치수를 함께 확인해 드립니다.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-box">
+      <div>
+        <h2>맞춤 제작·호환 치수는 상담으로 안내합니다</h2>
+        <p>케이지·방석·커버·넥카라처럼 아이 몸에 맞춰야 하는 용품은 체중·체장·서 있는 키를 알려 주시면 조건에 맞는 치수를 함께 확인해 드립니다. 급하지 않게, 보호자 눈높이에 맞춰 설명해 드립니다.</p>
+      </div>
+      <div class="cta-contact">
+        <a class="btn btn-tan" href="tel:1522-1506"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> 전화 상담 1522-1506</a>
+        <a class="btn btn-line" href="mailto:a01041425098@gmail.com?subject=[옥시펫몰 문의] 케이지 크기·맞춤 제작 상담&amp;body=안녕하세요. 옥시펫몰 케이지 크기·맞춤 제작 문의드립니다.
+
+- 아이 구분(강아지/고양이): 
+- 체중: 
+- 체장(코끝~꼬리 시작): 
+- 서 있는 키: 
+- 생각하는 케이지·이동장 종류: 
+
+답변 부탁드립니다.">이메일 문의</a>
+        <p class="cta-lines">대전광역시 대덕구 벚꽃길 116-1<br>a01041425098@gmail.com</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main><footer class="foot" id="contact">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand"><svg viewBox="0 0 64 64" width="40" height="40" aria-hidden="true" focusable="false"><rect width="64" height="64" rx="16" fill="#26493c"/><path d="M20 44c0-8 5-13 12-13s12 5 12 13" fill="none" stroke="#f2e6cf" stroke-width="3.4" stroke-linecap="round"/><circle cx="23" cy="25" r="4.2" fill="#f2e6cf"/><circle cx="32" cy="20.5" r="4.2" fill="#f2e6cf"/><circle cx="41" cy="25" r="4.2" fill="#f2e6cf"/><path d="M32 50v6" stroke="#f2e6cf" stroke-width="3.4" stroke-linecap="round"/></svg><strong>옥시펫몰</strong></div>
+        <p>반려견 보조케어·노령견·수술 후 케어를 위한 보조·케어 용품을 한곳에 모은 안내몰입니다. 아픈 아이와 늙은 아이가 편하게 한 걸음 내딛도록 돕습니다.</p>
+        <p style="margin-top:10px;font-size:14px;color:#7d776c">© 옥시펫몰 (운영: 주식회사 세보에너지) · 상품 상담 및 주문 문의 <a href="tel:1522-1506" style="color:#26493c;font-weight:700">1522-1506</a> · <a href="mailto:a01041425098@gmail.com" style="color:#26493c;font-weight:700">a01041425098@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>카테고리</h4>
+        <ul><li><a href="../../c/brace.html">관절·무릎 보호대</a></li><li><a href="../../c/wheelchair.html">휠체어·보행 보조</a></li><li><a href="../../c/ramp.html">논슬립 계단·슬로프·매트</a></li><li><a href="../../c/harness.html">리프팅·재활 하네스</a></li><li><a href="../../c/recovery.html">수술 후 회복·넥카라·보호복</a></li><li><a href="../../c/senior.html">노령견 침대·기저귀·배변 케어</a></li><li><a href="../../c/oxygen.html">옥시펫 산소케어 존</a></li><li><a href="../../c/guide.html">케어 가이드·맞춤 제작 안내</a></li><li><a href="../../c/hygiene.html">위생·배변·구강 케어</a></li><li><a href="../../c/wellness.html">펫 웰니스·생활 용품</a></li><li><a href="../../c/dining.html">급식·급수</a></li><li><a href="../../c/outdoor.html">산책·외출 안전</a></li></ul>
+      </div>
+      <div>
+        <h4>상담·문의</h4>
+        <ul>
+          <li>전화 <a href="tel:1522-1506">1522-1506</a></li>
+          <li><a href="mailto:a01041425098@gmail.com">a01041425098@gmail.com</a></li>
+          <li>대전광역시 대덕구 벚꽃길 116-1</li>
+          <li><a href="../../tools/cage-size/">무료 참고표 · 케이지 크기</a></li>
+          <li><a href="../../shop/index.html">전체 품목 보기</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-biz"><b>사업자 정보</b> · 주식회사 세보에너지 · 대표 김대현 · 사업자등록번호 314-81-99639 · 대전광역시 대덕구 벚꽃길 116-1 · 1522-1506 · a01041425098@gmail.com</div>
+    <p class="foot-note">이 사이트는 상품 안내용 비공개 미리보기입니다. 주문과 결제는 받지 않으며, 모든 가격은 상담으로 안내합니다. 이미지는 대표 이미지로 실제 제품과 다를 수 있습니다. 옥시펫·오투조이 산소캡슐은 KC 적합등록을 마친 비의료기기 웰니스 장비이며, 의료 목적이 아닙니다. 아이의 건강 상태에 대한 판단과 진료 방침은 담당 동물병원 원장님과 상의해 주세요.</p>
+  </div>
+</footer>
+<nav class="mbar" aria-label="빠른 메뉴">
+  <a href="../../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>홈</span></a>
+  <a href="../../shop/index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>품목</span></a>
+  <a href="../../c/guide.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V6a2 2 0 0 1 2-2h9l5 5v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M8 12h8M8 16h5"/></svg><span>가이드</span></a>
+  <a class="mbar-tel" href="tel:1522-1506"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>전화</span></a>
+</nav>
+<script src="../../assets/js/app.js" defer></script>
+<script>
+(function () {
+  "use strict";
+  var BANDS = {"dog":[{"id":"d1","label":"초소형견","max":3,"weight":"3kg 미만","body":"25~30cm","cage":"45 × 35 × 40","carrier":"38 × 28 × 28","tip":"기내 동반 이동장은 항공사 소프트백 규정을 함께 확인하세요."},{"id":"d2","label":"소형견","max":6,"weight":"3~6kg","body":"30~38cm","cage":"55 × 40 × 50","carrier":"48 × 32 × 32","tip":"몸이 길거나 통통한 아이는 한 치수 위가 맞을 수 있습니다."},{"id":"d3","label":"소형~중형견","max":10,"weight":"6~10kg","body":"38~48cm","cage":"65 × 45 × 55","carrier":"58 × 40 × 40","tip":"경계 체중이면 넉넉한 쪽(한 치수 위)을 권합니다."},{"id":"d4","label":"중형견","max":20,"weight":"10~20kg","body":"48~62cm","cage":"80 × 55 × 65","carrier":"72 × 48 × 50","tip":"다리가 긴 아이는 높이를 한 치수 더 여유 있게 봅니다."},{"id":"d5","label":"중대형견","max":30,"weight":"20~30kg","body":"62~75cm","cage":"95 × 65 × 75","carrier":"85 × 56 × 60","tip":"차량 이동은 트렁크·좌석 폭을 먼저 재어 보세요."},{"id":"d6","label":"대형견","max":45,"weight":"30~45kg","body":"75~90cm","cage":"110 × 75 × 85","carrier":"98 × 64 × 70","tip":"케이지 무게와 접이식 여부도 함께 살펴보세요."},{"id":"d7","label":"초대형견","max":999,"weight":"45kg 이상","body":"90cm 이상","cage":"125 × 85 × 95","carrier":"115 × 72 × 80","tip":"항공 이동은 항공사·기종별 규정을 먼저 확인하세요."}],"cat":[{"id":"c1","label":"소형묘","max":3,"weight":"3kg 미만","body":"30cm 내외","cage":"50 × 40 × 50","carrier":"35 × 25 × 25","tip":"1단 기준입니다. 위쪽 선반을 두면 높이 80cm 안팎도 좋습니다."},{"id":"c2","label":"성묘","max":5,"weight":"3~5kg","body":"35~45cm","cage":"60 × 45 × 60","carrier":"42 × 28 × 28","tip":"2단 선반형이면 높이 90~110cm를 권합니다."},{"id":"c3","label":"대형묘","max":8,"weight":"5~8kg","body":"45~52cm","cage":"75 × 55 × 70","carrier":"50 × 35 × 35","tip":"2단 선반형이면 높이 110~130cm를 권합니다."},{"id":"c4","label":"초대형묘","max":999,"weight":"8kg 이상","body":"52cm 이상","cage":"90 × 60 × 80","carrier":"58 × 40 × 40","tip":"2단 선반형이면 높이 120cm 이상을 권합니다."}]};
+  var kind = "dog";
+  var input = document.getElementById("cageWeight");
+  var result = document.getElementById("cageResult");
+  if (!input || !result) return;
+  var who = document.getElementById("cgWho");
+  var bandEl = document.getElementById("cgBand");
+  var cageEl = document.getElementById("cgCage");
+  var carrierEl = document.getElementById("cgCarrier");
+  var lenEl = document.getElementById("cgLen");
+  var tipEl = document.getElementById("cgTip");
+  var segs = Array.prototype.slice.call(document.querySelectorAll(".cg-seg-btn"));
+  var rows = Array.prototype.slice.call(document.querySelectorAll(".cg-row"));
+  function bandFor(w) {
+    var list = BANDS[kind];
+    for (var i = 0; i < list.length; i++) {
+      if (w < list[i].max) return list[i];
+    }
+    return list[list.length - 1];
+  }
+  function fmt(w) {
+    return (Math.round(w * 10) / 10).toString().replace(/\.0$/, "");
+  }
+  function render() {
+    var w = parseFloat(input.value);
+    var ok = isFinite(w) && w > 0 && w <= 120;
+    if (!ok) {
+      who.textContent = kind === "dog" ? "강아지" : "고양이";
+      bandEl.textContent = "체중을 입력해 주세요";
+      cageEl.textContent = "—";
+      carrierEl.textContent = "—";
+      lenEl.textContent = "—";
+      tipEl.textContent = "0.5~120 사이 숫자로 입력해 주세요.";
+      rows.forEach(function (r) { r.classList.remove("is-sel"); });
+      return;
+    }
+    var b = bandFor(w);
+    who.textContent = (kind === "dog" ? "강아지" : "고양이") + " · " + fmt(w) + "kg";
+    bandEl.textContent = b.label;
+    cageEl.textContent = b.cage;
+    carrierEl.textContent = b.carrier;
+    lenEl.textContent = b.body;
+    tipEl.textContent = b.tip;
+    rows.forEach(function (r) {
+      r.classList.toggle("is-sel", r.getAttribute("data-kind") === kind && r.getAttribute("data-id") === b.id);
+    });
+  }
+  segs.forEach(function (s) {
+    s.addEventListener("click", function () {
+      kind = s.getAttribute("data-kind");
+      segs.forEach(function (x) {
+        var on = x === s;
+        x.classList.toggle("on", on);
+        x.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      render();
+    });
+  });
+  input.addEventListener("input", render);
+  input.addEventListener("change", render);
+  Array.prototype.slice.call(document.querySelectorAll(".cg-stepbtn")).forEach(function (b) {
+    b.addEventListener("click", function () {
+      var cur = parseFloat(input.value);
+      if (!isFinite(cur)) cur = 0;
+      var next = cur + parseFloat(b.getAttribute("data-step"));
+      if (next < 0.5) next = 0.5;
+      if (next > 120) next = 120;
+      input.value = fmt(next);
+      render();
+    });
+  });
+  render();
+})();
+</script>
+</body>
+</html>

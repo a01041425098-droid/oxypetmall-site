@@ -364,3 +364,15 @@ table{border-collapse:collapse}
   .catnav a{padding:0 9px;font-size:14px}
   .catnav a.on::after{left:9px;right:9px}
 }
+
+/* 2027-01-02: 무료 도구(케이지 크기 참고표)로 이어지는 공통 배너 */
+.tool-banner{display:flex;align-items:center;gap:16px 24px;flex-wrap:wrap;background:#fff;border:1px solid #e4d9c4;border-left:5px solid var(--tan);border-radius:14px;padding:20px 24px;margin-top:26px}
+.tool-banner-copy{flex:1 1 320px;min-width:0}
+.tool-banner-tag{display:inline-flex;align-items:center;min-height:26px;padding:0 10px;border-radius:999px;background:var(--tan-s);color:#6b5528;font-size:12px;font-weight:700;letter-spacing:.02em;margin-right:8px}
+.tool-banner strong{font-size:18px;line-height:1.45}
+.tool-banner p{margin-top:4px;font-size:14.5px;line-height:1.72;color:var(--ink-2)}
+.tool-banner .btn{flex:0 0 auto}
+@media (max-width:680px){
+  .tool-banner{padding:18px 16px}
+  .tool-banner .btn{flex:1 1 100%}
+}
